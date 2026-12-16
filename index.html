@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký ở ký túc xá học kỳ hè</title>
+  </head>
+  <body>
+    <h1>Đăng ký ở ký túc xá học kỳ hè</h1>
+    <p>Phiếu dành cho sinh viên ở lại trường học kỳ hè. Hạn nộp: hết ngày 30 tháng 5.</p>
+    <form action="/phong-he" method="post">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required>
+      </p>
+      <p>
+        <label for="ma-sinh-vien">Mã sinh viên</label>
+        <input type="text" id="ma-sinh-vien" name="ma_sinh_vien" required>
+      </p>
+      <p>
+        <label for="loai-phong">Loại phòng</label>
+        <input type="text" id="loai-phong" name="loai_phong" required>
+        <input type="radio" name="loai_phong" id="loai-phong-4" value="phong_4" required>
+        <label for="loai-phong-4">Phòng 4 người</label>
+        <input type="radio" name="loai_phong" id="loai-phong-6" value="phong_6" required>
+        <label for="loai-phong-6">Phòng 6 người</label>
+      </p>
+      <p>
+        <label for="khu-nha">Khu nhà</label>
+        <select name="khu_nha" id="khu-nha">
+          <option value="nha_a">Nhà A</option>
+          <option value="nha_b">Nhà B</option>
+          <option value="nha_c">Nhà C</option>
+        </select>
+      </p>
+      <p>
+        <label for="tien-ich">Tiện ích muốn dùng:</label>
+        <input type="text" id="tien-ich" name="tien_ich" required>
+        <input type="checkbox" name="tien_ich" id="may-giat" value="may_giat">
+        <label for="may-giat">Máy giặt chung</label> 
+        <input type="checkbox" name="tien_ich" id="tu-lanh" value="tu_lanh"> 
+        <label for="tu-lanh">Tủ lạnh chung</label>
+        <input type="checkbox" name="tien_ich" id="de-xe" value="de_xe">
+        <label for="de-xe">Chỗ để xe đạp</label>
+      </p>
+      <p>
+        <label for="ghi-chu">Ghi chú</label>
+        <textarea name="ghi_chu" id="ghi-chu" maxlength="150"></textarea>
+      </p>
+      <button type="submit">Gửi phiếu</button>
+      <button type="reset">Nhập lại</button>
+    </form>
+  </body>
+</html>
